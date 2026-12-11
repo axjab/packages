@@ -1,14 +1,21 @@
 Package: core
-Version: 1.1.0
+Version: 1.2.0
 Section: metapackages
 Priority: important
 Architecture: all
 Maintainer: axjab <axjab@github.com>
 Description: Shared tools and dependencies for all hosts
  Installs personal scripts, terminal tools, networking utilities,
- credential management, build tools, audio support, VPN, containers
- and security packages.
-Depends: scripts,
+ credential management, remote access and sandboxing tools.
+Depends: locales,
+ iproute2,
+ openssh-client,
+ less,
+ bash-completion,
+ openssh-server,
+ bubblewrap,
+ socat,
+ scripts,
  fastfetch,
  network-manager,
  ca-certificates,
@@ -24,8 +31,14 @@ Depends: scripts,
  eza,
  bat,
  tree,
- pipewire,
  gopass,
  gopass-archive-keyring,
  yazi,
  gum (>= 2.0.2)
+X-Dependency-Notes:
+ openssh-server: Provides sshd for inbound SSH access.
+ Example client command: ssh a@workshop. The image or init system must start sshd.
+ bubblewrap: Runs commands in a namespace sandbox.
+ Example: bwrap --ro-bind / / --proc /proc --dev /dev --unshare-net /bin/sh
+ socat: Relays data between sockets and other endpoints.
+ Example: socat TCP-LISTEN:9000,bind=127.0.0.1,reuseaddr,fork TCP:127.0.0.1:8080
