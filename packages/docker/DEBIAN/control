@@ -1,4 +1,4 @@
-Package: core-osv
+Package: docker
 Version: 0.0.0
 Section: metapackages
 Priority: optional
