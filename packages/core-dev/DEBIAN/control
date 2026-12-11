@@ -1,15 +1,32 @@
 Package: core-dev
-Version: 0.0.0
+Version: 0.1.0
 Section: metapackages
 Priority: optional
 Architecture: all
 Maintainer: axjab <axjab@github.com>
-Description: dev shi
+Description: Development tools and language toolchains
 Depends: core,
- core-osv,
  pkg-cli,
- jq,
- tmux,
- pipx,
+ git,
+ gh,
+ glab,
+ hx,
+ glow,
+ ripgrep,
+ build-essential,
+ pkg-config,
+ python3,
+ python3-venv,
+ python3-pip,
+ golang-go,
+ shellcheck,
+ unzip,
  cmake,
  make
+X-Dependency-Notes:
+ build-essential: Provides the C/C++ compiler and standard build toolchain,
+ including tools needed by native extensions. Example: make
+ pkg-config: Supplies compiler and linker flags for installed development libraries.
+ Example, after installing libssl-dev: pkg-config --cflags --libs openssl
+ shellcheck: Finds common errors in shell scripts before execution.
+ Example: shellcheck script.sh
