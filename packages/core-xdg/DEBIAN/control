@@ -1,5 +1,5 @@
 Package: core-xdg
-Version: 0.0.0
+Version: 0.1.0
 Section: metapackages
 Priority: important
 Architecture: all
@@ -8,6 +8,7 @@ Description: Desktop tools and dependencies
  Installs the shared core package together with monitor controls,
  desktop portals, and Wayland utilities.
 Depends: core,
+ pipewire,
  ddcutil,
  xdg-desktop-portal,
  xdg-desktop-portal-gtk,
