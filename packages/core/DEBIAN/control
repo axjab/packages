@@ -1,0 +1,31 @@
+Package: core
+Version: 1.1.0
+Section: metapackages
+Priority: important
+Architecture: all
+Maintainer: axjab <axjab@github.com>
+Description: Shared tools and dependencies for all hosts
+ Installs personal scripts, terminal tools, networking utilities,
+ credential management, build tools, audio support, VPN, containers
+ and security packages.
+Depends: scripts,
+ fastfetch,
+ network-manager,
+ ca-certificates,
+ libpam-u2f, pamu2fcfg,
+ curl,
+ chafa,
+ gnupg2,
+ rsync,
+ sshfs,
+ jq,
+ tmux,
+ pipx,
+ eza,
+ bat,
+ tree,
+ pipewire,
+ gopass,
+ gopass-archive-keyring,
+ yazi,
+ gum (>= 2.0.2)

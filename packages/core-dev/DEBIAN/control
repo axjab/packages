@@ -1,0 +1,15 @@
+Package: core-dev
+Version: 0.0.0
+Section: metapackages
+Priority: optional
+Architecture: all
+Maintainer: axjab <axjab@github.com>
+Description: dev shi
+Depends: core,
+ core-osv,
+ pkg-cli,
+ jq,
+ tmux,
+ pipx,
+ cmake,
+ make
